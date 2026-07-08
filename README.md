@@ -1,16 +1,14 @@
-## Hi there 👋
+<img width="1280" height="51" src="https://github.com/user-attachments/assets/4fca3ccb-99b5-4158-bbec-907691fb2780" />
 
-<!--
-**M00nKipm07/M00nKipm07** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<img width="736" src="https://github.com/user-attachments/assets/86f64933-9591-4957-9899-55172a634fbb" />
 
-Here are some ideas to get you started:
+<p align="center">
+<sub>c*h encouraged unless said otherwise.</sub>
+</p>
+<p align="center">
+<sub>dnc my skins pls, thank yew !! ( ᵒ̴̶̷̥́◡ ᵒ̴̶̷̣̥̀⸝⸝) </sub>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+</p>
+</p>
+
+<img width="1280" height="51" src="https://github.com/user-attachments/assets/7e2e6db9-ef76-489c-9140-633d49f223ce" />
